@@ -1,12 +1,13 @@
-# South Rookies Room
+# HELIOSR South Rookies Room
 
-アキラ・ウィルの部屋へ。。。
+アキラ・ウィルの部屋へ...
 
 [进入房间](https://south-rookies-room.ismailaolveira.chatgpt.site) · [下载离线网页](offline/loft.html) · [观看 CG 短片](media/South-Rookies-Room.mp4) · [手机版短片](media/South-Rookies-Room-Mobile.mp4)
 
 ![房间实景](media/room.jpg)
 
-在两张床之间的书架旁走一走，到窗边坐下，或是打开灯看看夜晚的房间。网页默认显示日文，可切换到中文。点开画面中的问号可以查看操作说明。
+参考了游戏截图和日月王子的花前，基本把内饰都做好了。
+网页默认显示日文，可切换到中文。点开画面中的问号可以查看操作说明。
 
 ## 离线游玩
 
@@ -28,6 +29,8 @@ npm run build
 
 ## 创作
 
-YuumiyaRK 和 GPT6.3
+GPT6.3Astra 高
+2026/12/13：短片同步公开在bilibili：BV15TCCzzEn3
+请随意游玩，后续更新south客厅
 
 项目使用 Three.js，许可声明保留在打包文件中。
