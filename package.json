@@ -1,0 +1,11 @@
+{
+  "name": "south-rookies-room",
+  "private": true,
+  "scripts": {
+    "build": "node build.cjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "three": "^0.170.0"
+  }
+}
